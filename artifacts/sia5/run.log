@@ -1,0 +1,86 @@
+{
+ "verdict": "ADAPTIVE_DISCOVERY_METHOD_SUPPORTED",
+ "seconds": 177.656,
+ "headline": {
+  "halving_015": {
+   "1200": 0.4375,
+   "2400": 0.7125,
+   "4800": 1.0625,
+   "9600": 1.6875
+  },
+  "adapt_015": {
+   "1200": 0.5,
+   "2400": 0.8875,
+   "4800": 1.3125,
+   "9600": 2.0625
+  },
+  "halving_020": {
+   "1200": 0.9875,
+   "2400": 1.6375,
+   "4800": 2.35,
+   "9600": 2.95
+  },
+  "adapt_020": {
+   "1200": 1.3,
+   "2400": 2.0375,
+   "4800": 2.7625,
+   "9600": 3.0
+  },
+  "block_raw_020": {
+   "1200": 1.05,
+   "2400": 1.6625,
+   "4800": 2.2125,
+   "9600": 2.9125
+  },
+  "pair_always_noshock": {
+   "noshock|0.15|4800": 1.375,
+   "noshock|0.20|2400": 2.075
+  },
+  "sparse_avg": {
+   "adapt": 1.7328125,
+   "halving": 1.4781250000000001,
+   "block_raw": 1.4078125,
+   "pair_always": 1.7328125
+  },
+  "sparse_avg_salt2": {
+   "adapt": 1.8203125,
+   "halving": 1.471875
+  },
+  "null_false_adapt": {
+   "null|0.00|1200": 0.025,
+   "null|0.00|2400": 0.0,
+   "null|0.00|4800": 0.0,
+   "null|0.00|9600": 0.0
+  },
+  "dense": [
+   6.2,
+   5.575
+  ],
+  "noshock": {
+   "noshock|0.15|4800": [
+    1.775,
+    1.9125
+   ],
+   "noshock|0.20|2400": [
+    2.725,
+    2.6875
+   ]
+  },
+  "pair_rate": {
+   "shock": 0.9990384615384615,
+   "noshock": 0.0
+  }
+ },
+ "hyps": {
+  "H1_dominates_halving_in_sparse_cells": true,
+  "H2_mean_gain_over_halving": true,
+  "H3_false_discoveries_bounded_on_null_worlds": true,
+  "H4_precision": true,
+  "H5_attribution_pairing_not_scheduling": true,
+  "H6_dense_regime_holds": true,
+  "H7_no_harm_without_shared_shock": true,
+  "H8_regime_diagnosis": true,
+  "H9_budget_respected": true,
+  "H10_replication": true
+ }
+}

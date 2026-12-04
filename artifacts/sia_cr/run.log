@@ -1,0 +1,115 @@
+{
+ "verdict": "CERTIFY_AND_RETIRE_SUPPORTED",
+ "seconds": 275.281,
+ "headline": {
+  "halving_015": {
+   "1200": 0.375,
+   "2400": 0.7375,
+   "4800": 0.9125,
+   "9600": 1.65
+  },
+  "halving_020": {
+   "1200": 0.95,
+   "2400": 1.5625,
+   "4800": 2.4375,
+   "9600": 2.9125
+  },
+  "adapt_015": {
+   "1200": 0.5625,
+   "2400": 0.7625,
+   "4800": 1.45,
+   "9600": 2.1125
+  },
+  "adapt_020": {
+   "1200": 1.3625,
+   "2400": 2.0875,
+   "4800": 2.775,
+   "9600": 3.0
+  },
+  "retire_015": {
+   "1200": 0.5625,
+   "2400": 0.925,
+   "4800": 2.225,
+   "9600": 2.8625
+  },
+  "retire_020": {
+   "1200": 1.3625,
+   "2400": 2.2875,
+   "4800": 2.975,
+   "9600": 3.0
+  },
+  "retire_noaccept_015": {
+   "1200": 0.5625,
+   "2400": 0.8625,
+   "4800": 2.15,
+   "9600": 2.75
+  },
+  "retire_noaccept_020": {
+   "1200": 1.3625,
+   "2400": 2.2625,
+   "4800": 2.9875,
+   "9600": 3.0
+  },
+  "sparse_avg": {
+   "halving": 1.4421875,
+   "adapt": 1.7640624999999999,
+   "retire": 2.025,
+   "retire_noaccept": 1.9921875
+  },
+  "sparse_avg_salt2": {
+   "halving": 1.4796875,
+   "adapt": 1.746875,
+   "retire": 1.9796875,
+   "retire_noaccept": 1.9421875
+  },
+  "null_false_retire": {
+   "null|0.00|1200": 0.0125,
+   "null|0.00|2400": 0.0,
+   "null|0.00|4800": 0.0,
+   "null|0.00|9600": 0.0
+  },
+  "retire_mode_rate_by_budget": {
+   "1200": 0.0,
+   "2400": 1.0,
+   "4800": 1.0,
+   "9600": 1.0
+  },
+  "mean_budget_retire_sparse": 3836.95625
+ },
+ "hyps": {
+  "H1_dominates_incumbent": true,
+  "H2_mean_gain_over_incumbent": true,
+  "H3_false_bounded": true,
+  "H4_precision": true,
+  "H5_frontier_015": true,
+  "H6_dense_and_noshock_no_harm": true,
+  "H7_budget_respected": true,
+  "H8_replication": true
+ },
+ "dec": {
+  "fe8589d08efbb26ffa41865348abbbe7|retire_vs_adapt_sparse": [
+   0.2609375,
+   "CONFIRMED"
+  ],
+  "fe8589d08efbb26ffa41865348abbbe7|retire_vs_noaccept_sparse": [
+   0.0328125,
+   "INFORMATIVE_NULL"
+  ],
+  "fe8589d08efbb26ffa41865348abbbe7|retire_vs_halving_sparse": [
+   0.5828125,
+   "CONFIRMED"
+  ],
+  "9f83be411138e9c843270fead96a0ca0|retire_vs_adapt_sparse": [
+   0.2328125,
+   "CONFIRMED"
+  ],
+  "9f83be411138e9c843270fead96a0ca0|retire_vs_noaccept_sparse": [
+   0.0375,
+   "INFORMATIVE_NULL"
+  ],
+  "9f83be411138e9c843270fead96a0ca0|retire_vs_halving_sparse": [
+   0.5,
+   "CONFIRMED"
+  ]
+ }
+}

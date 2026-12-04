@@ -1,0 +1,96 @@
+{
+ "verdict": "DECISION_GRADE_DISCOVERY_SUPPORTED",
+ "s": 982.496,
+ "hyps": {
+  "H1_decide_promotes_more_true_than_halving": true,
+  "H2_decide_reaches_the_two_x_result_at_under_sixty_percent_of_its_cost": true,
+  "H3_no_inflation_of_false_promotions": true,
+  "H4_no_harm_under_strong_loadings": true,
+  "H5_control_variate_is_load_bearing": true,
+  "H6_no_harm_without_a_shock": true,
+  "H7_cap_and_determinism_respected": true,
+  "H8_replication_of_the_primary_decision": true
+ },
+ "headline": {
+  "af0def17ebd3ae551ed6131cd4759dad": {
+   "halving4800": 1.062,
+   "cv4800": 2.09,
+   "cv9600": 2.554,
+   "decide": 2.621,
+   "decide_raw": 1.817
+  },
+  "fb5232cb8652734cd4835a59dce169b5": {
+   "halving4800": 1.094,
+   "cv4800": 2.137,
+   "cv9600": 2.55,
+   "decide": 2.648,
+   "decide_raw": 1.856
+  }
+ },
+ "budget": {
+  "af0def17ebd3ae551ed6131cd4759dad": {
+   "halving4800": 4800.0,
+   "cv4800": 4800.0,
+   "cv9600": 9590.0,
+   "decide": 4265.6,
+   "decide_raw": 8471.8
+  },
+  "fb5232cb8652734cd4835a59dce169b5": {
+   "halving4800": 4800.0,
+   "cv4800": 4800.0,
+   "cv9600": 9590.0,
+   "decide": 4317.7,
+   "decide_raw": 8597.7
+  }
+ },
+ "dec": {
+  "af0def17ebd3ae551ed6131cd4759dad|decide_vs_halving": [
+   "CONFIRMED",
+   1.558,
+   [
+    1.468,
+    1.648
+   ]
+  ],
+  "af0def17ebd3ae551ed6131cd4759dad|decide_vs_cv4800": [
+   "CONFIRMED",
+   0.531,
+   [
+    0.441,
+    0.621
+   ]
+  ],
+  "af0def17ebd3ae551ed6131cd4759dad|decide_vs_raw_strong": [
+   "CONFIRMED",
+   0.919,
+   [
+    0.768,
+    1.069
+   ]
+  ],
+  "fb5232cb8652734cd4835a59dce169b5|decide_vs_halving": [
+   "CONFIRMED",
+   1.554,
+   [
+    1.461,
+    1.647
+   ]
+  ],
+  "fb5232cb8652734cd4835a59dce169b5|decide_vs_cv4800": [
+   "CONFIRMED",
+   0.51,
+   [
+    0.425,
+    0.596
+   ]
+  ],
+  "fb5232cb8652734cd4835a59dce169b5|decide_vs_raw_strong": [
+   "CONFIRMED",
+   0.994,
+   [
+    0.839,
+    1.149
+   ]
+  ]
+ }
+}
