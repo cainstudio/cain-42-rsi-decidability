@@ -1,0 +1,176 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 13,
+  "PASS": 12,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 1,
+  "verifiers_run_ok": 12,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "b1r-second-order-replication-2026-11-30",
+   "seal": "OMEGA-000001015",
+   "listing": "MANIFEST.json",
+   "files_verified": 6,
+   "verifier": "verify_b1r_offline.py",
+   "tail": "B1R OK \u00b7 INFORMATIVE_NULL \u00b7 n=16 \u00b7 effect +0.001555 \u00b7 MDE 0.016734 \u00b7 P1-X2 +0.005084",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.14
+  },
+  {
+   "bundle": "bar1-sesoi-asymmetry-2026-11-30",
+   "seal": "OMEGA-000001065",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_bar1_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.15
+  },
+  {
+   "bundle": "clt-2-open-world-cross-lineage-2026-12-01",
+   "seal": "OMEGA-000001559",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_clt_2_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.13
+  },
+  {
+   "bundle": "clt-2b-residual-gate-transfer-2026-12-01",
+   "seal": "OMEGA-000001577",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_clt_2b_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.13
+  },
+  {
+   "bundle": "clt-cross-lineage-transfer-2026-11-30",
+   "seal": "OMEGA-000001342",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_clt_offline.py",
+   "tail": "0 failed check(s)",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "csp3-sesoi-boundary-2026-11-30",
+   "seal": "OMEGA-000001072",
+   "listing": "MANIFEST.json",
+   "files_verified": 11,
+   "verifier": "verify_csp3_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.15
+  },
+  {
+   "bundle": "frd-frontier-docket-2026-11-30",
+   "seal": "OMEGA-000001260",
+   "listing": "MANIFEST.json",
+   "files_verified": 11,
+   "verifier": "verify_frd_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "pps-poisoned-pilot-2026-11-30",
+   "seal": "OMEGA-000001253",
+   "listing": "MANIFEST.json",
+   "files_verified": 11,
+   "verifier": "verify_pps_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "pwr-block-budget-2026-11-30",
+   "seal": "OMEGA-000001069",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_pwr_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "rsd-rsi-decidability-2026-11-30",
+   "seal": "OMEGA-000000995",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_rsd_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.6
+  },
+  {
+   "bundle": "sia12m-pilot-audit-2026-11-30",
+   "seal": "OMEGA-000001183",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_sia12m_offline.py",
+   "tail": "}",
+   "verifier_state": "fail",
+   "state": "FAIL",
+   "reasons": [
+    "verifier_exit_1"
+   ],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "sia19v-mutation-audit-2026-11-30",
+   "seal": "OMEGA-000001255",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_sia19v_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.73
+  },
+  {
+   "bundle": "xlt-cross-lineage-transfer-2026-11-30",
+   "seal": "OMEGA-000001031",
+   "listing": "MANIFEST.json",
+   "files_verified": 10,
+   "verifier": "verify_xlt_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.4
+  }
+ ]
+}
